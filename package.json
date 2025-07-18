@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
@@ -22,9 +22,11 @@
     "@angular/router": "^17.3.0",
     "@ngu/carousel": "^9.0.0",
     "country-state-city": "^3.2.1",
+    "dotenv": "^8.2.0",
     "ng-zorro-antd": "^19.0.2",
     "ngx-color-picker": "^17.0.0",
     "ngx-intl-tel-input-gg": "^1.0.12",
+    "node-fetch": "^3.3.2",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.14.3"
